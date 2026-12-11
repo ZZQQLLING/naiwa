@@ -1,0 +1,18 @@
+# Local secrets & credentials (NEVER commit!)
+.env
+.env.*
+*creds*.json
+*secret*
+*token*
+*key*.txt
+*.local.json
+templates/bot.qqofficial.json
+templates/tavily.json
+
+# Runtime & OS files
+data/
+logs/
+*.sqlite3
+*.log
+.DS_Store
+Thumbs.db

@@ -1,0 +1,11 @@
+{
+  "name": "qwen3:8b",
+  "provider_uuid": "<PROVIDER_UUID>",
+  "abilities": ["func_call"],
+  "extra_args": {
+    "num_ctx": 8192,
+    "temperature": 0.85,
+    "top_p": 0.9,
+    "repeat_penalty": 1.18
+  }
+}

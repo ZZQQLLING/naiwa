@@ -1,0 +1,6 @@
+{
+  "name": "Local Ollama",
+  "requester": "ollama-chat",
+  "base_url": "http://127.0.0.1:11434",
+  "api_keys": []
+}

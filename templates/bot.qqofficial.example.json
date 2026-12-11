@@ -1,0 +1,15 @@
+{
+  "name": "QQ Official AI Bot",
+  "description": "Official QQ Bot (WebSocket) powered by local Ollama qwen3:8b",
+  "adapter": "qqofficial-omni",
+  "enable": true,
+  "use_pipeline_uuid": "<PIPELINE_UUID>",
+  "adapter_config": {
+    "appid": "YOUR_QQ_APPID",
+    "secret": "YOUR_QQ_APPSECRET",
+    "token": "",
+    "enable-webhook": false,
+    "enable-markdown-rendering": false,
+    "enable-stream-reply": false
+  }
+}
